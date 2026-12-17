@@ -1,0 +1,83 @@
+.contact-section {
+  padding-block: 3rem 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.contact-section h2 {
+  margin: 0 0 1.25rem;
+  color: var(--ink);
+  font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.contact-text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 2.5rem;
+}
+
+.contact-text p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: 0;
+}
+
+.contact-text span {
+  color: var(--muted);
+}
+
+.contact-text a {
+  color: var(--accent-dark);
+  overflow-wrap: anywhere;
+  text-decoration-color: transparent;
+  text-underline-offset: .2em;
+  transition: text-decoration-color .2s ease;
+}
+
+.contact-text a:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.contact-text .contact-email {
+  flex-basis: 100%;
+  display: grid;
+  gap: .2rem;
+  margin-bottom: .75rem;
+}
+
+.contact-email a {
+  width: fit-content;
+  font-size: clamp(1.15rem, 3vw, 1.8rem);
+  font-weight: 750;
+  letter-spacing: -.025em;
+  text-decoration: underline;
+  text-decoration-color: #edaec8;
+  text-decoration-thickness: .12em;
+  text-underline-offset: .24em;
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--body);
+  font-size: .9rem
+}
+
+.site-footer p {
+  margin: 0
+}
+
+.site-footer>a {
+  color: var(--body)
+}
+
+.site-footer>a:hover {
+  color: var(--accent-dark)
+}

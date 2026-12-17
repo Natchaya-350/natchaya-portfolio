@@ -1,0 +1,20 @@
+:root {
+  color-scheme: light;
+  --page: #ffffff;
+  --surface: #ffffff;
+  --soft: #ffebf3;
+  --lilac: #f9d5e5;
+  --pink: #ffd9e9;
+  --blue: #fff5ed;
+  --ink: #251c24;
+  --body: #5e505b;
+  --muted: #756473;
+  --border: #edc7d8;
+  --border-strong: #d98faf;
+  --accent: #b0135b;
+  --accent-dark: #870c43;
+  --green: #870c43;
+  --green-soft: #fff1f5;
+  --shadow: 0 22px 50px rgb(112 45 77/10%);
+  --content: 1240px
+}

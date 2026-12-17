@@ -1,0 +1,144 @@
+@media(max-width:760px) {
+  html {
+    scroll-padding-top: 5rem
+  }
+
+  .wrap {
+    width: min(calc(100% - 2rem), 620px)
+  }
+
+  .section {
+    padding-block: 4.5rem
+  }
+
+  .site-header {
+    min-height: 4.8rem;
+    padding-inline: 1rem
+  }
+
+  .brand {
+    font-size: 1.1rem
+  }
+
+  .brand-mark {
+    width: 2.55rem
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 2.9rem;
+    height: 2.9rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    margin-left: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 13px
+  }
+
+  .menu-toggle span {
+    width: 1.15rem;
+    height: 2px;
+    background: var(--ink);
+    border-radius: 2px;
+    transition: transform .18s
+  }
+
+  .menu-toggle[aria-expanded=true] span:first-child {
+    transform: translateY(.22rem) rotate(45deg)
+  }
+
+  .menu-toggle[aria-expanded=true] span:last-child {
+    transform: translateY(-.22rem) rotate(-45deg)
+  }
+
+  .site-nav {
+    position: absolute;
+    top: calc(100% + .4rem);
+    right: 1rem;
+    left: 1rem;
+    display: none;
+    align-items: stretch;
+    padding: .55rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow)
+  }
+
+  .site-nav.open {
+    display: grid
+  }
+
+  .nav-link {
+    padding: .8rem .9rem;
+    font-size: .98rem
+  }
+
+  .header-actions {
+    gap: .45rem
+  }
+
+  .button-soft {
+    min-height: 2.9rem;
+    padding-inline: .8rem;
+    font-size: .9rem
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    min-height: auto;
+    padding-block: 2.2rem 4.5rem
+  }
+
+  .hero-art-wrap {
+    order: 2;
+    width: min(100%, 355px);
+    min-height: 30rem;
+    margin-inline: auto;
+    transform: none
+  }
+
+  .hero-copy {
+    order: 1;
+    padding-block: 0
+  }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 10vw, 4rem)
+  }
+
+  .hero-lede {
+    font-size: 1.05rem
+  }
+
+  .section-heading h2 {
+    font-size: clamp(2.65rem, 12vw, 3.7rem)
+  }
+
+  .project-list {
+    grid-template-columns: 1fr
+  }
+
+  .project-copy {
+    padding: 1.5rem
+  }
+
+  .project-copy h3 {
+    font-size: 2.7rem
+  }
+
+  .site-footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: .8rem 1rem
+  }
+
+  .site-footer>:nth-child(even) {
+    text-align: right
+  }
+}
