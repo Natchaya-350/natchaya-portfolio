@@ -142,7 +142,7 @@
     'Internship': 'การฝึกงาน',
     'Seeking a Full Stack Developer internship': 'กำลังมองหาที่ฝึกงานตำแหน่ง Full Stack Developer',
     'Available April–November 2027': 'ช่วงเวลาฝึกงาน เมษายน–พฤศจิกายน 2570',
-    'Computer Engineering student interested in frontend development, with experience building Dorm Hub and working with React, Next.js, TypeScript, and Tailwind CSS. Detail-oriented and eager to develop website skills through hands-on work.': 'นักศึกษาวิศวกรรมคอมพิวเตอร์ที่สนใจการพัฒนา Frontend มีประสบการณ์สร้างโปรเจกต์ Dorm Hub และใช้ React, Next.js, TypeScript และ Tailwind CSS ใส่ใจรายละเอียดและตั้งใจพัฒนาทักษะการสร้างเว็บไซต์ผ่านการลงมือทำจริง',
+    'Computer Engineering student interested in fullstack development, with experience building Dorm Hub and working with React, Next.js, TypeScript, and Tailwind CSS. Detail-oriented and eager to develop website skills through hands-on work.': 'นักศึกษาวิศวกรรมคอมพิวเตอร์ที่สนใจการพัฒนา Full Stack มีประสบการณ์สร้างโปรเจกต์ Dorm Hub และใช้ React, Next.js, TypeScript และ Tailwind CSS ใส่ใจรายละเอียดและตั้งใจพัฒนาทักษะการสร้างเว็บไซต์ผ่านการลงมือทำจริง',
     "Let's build": 'มาสร้าง',
     'something': 'สิ่ง',
     'great.': 'ดี ๆ ด้วยกัน',
